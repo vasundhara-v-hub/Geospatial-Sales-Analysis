@@ -15,5 +15,13 @@ An interactive dashboard that analyzes sales performance across different cities
 - Region-wise sales comparison.
 - Total sales, profit, orders, and customers.
 
-## Dashboard
-[View Interactive Dashboard](PASTE_YOUR_LOOKER_STUDIO_LINK_HERE)
+## Project Files
+- Store Sales Dataset
+- City Coordinates Dataset
+- Dashboard PDF Report
+
+## Live Dashboard
+https://datastudio.google.com/reporting/7cdf00f0-e807-40a9-be30-a97d0e2661c8
+
+## Dashboard Preview
+Download the PDF report from this repository to explore the dashboard.
